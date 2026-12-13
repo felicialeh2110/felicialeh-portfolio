@@ -1255,6 +1255,27 @@ dialog.cs::backdrop{background:rgba(14,32,24,.55);backdrop-filter:blur(4px)}
 @media (max-width:640px){.cs-stats,.cs-two{grid-template-columns:1fr}.cs-flow{grid-template-columns:1fr 1fr}.cs-miss{grid-template-columns:1fr}.cs-slide{max-width:220px}}
 .cs section{padding:26px 0 0!important;min-height:0!important;margin:26px 0 0!important;background:none!important}
 .cs .cs-in>h2+.cs-stats{margin-bottom:4px}
+/* ===== v21: friendlier, shorter case study ===== */
+dialog.cs2{width:min(720px,94vw)}
+.cs2 h2{font-size:clamp(24px,3vw,32px);margin:0 0 6px;max-width:none}
+.cs2 h3{font-size:17px;margin-bottom:12px}
+.cs2 section{padding:20px 0 0!important;margin:20px 0 0!important}
+.cs-row{display:grid;grid-template-columns:220px 1fr;gap:20px;align-items:center}
+.cs-row>p{font-size:15.5px;line-height:1.6;color:#33443A;margin:0}
+.cs-ig{background:#fff;border-radius:14px;padding:10px;box-shadow:0 10px 24px -18px rgba(20,40,28,.6)}
+.cs-ig-h{display:flex;align-items:center;gap:6px;font:700 11px var(--body);margin-bottom:6px}
+.cs-ig-h i{width:16px;height:16px;border-radius:50%;background:linear-gradient(135deg,#F7B267,#E2496F)}
+.cs-ig p{font-size:9.5px;line-height:1.35;color:#4A4F57;margin:0;max-height:96px;overflow:hidden}
+.cs-ig small,.cs-ex{display:block;font-size:11px;color:#7D8B80;margin-top:6px}
+.cs2 .cs-angles{margin:0}
+.cs2 .cs-angles li.win span::after{content:"  · wins";color:#3E7A2E}
+.cs2 .cs-angles li:first-child:not(.win) span::after{content:none}
+.cs2 .cs-slide{border-color:#F0607E;padding:8px}
+.cs2 .cs-slide svg{display:block;width:100%;height:auto;border-radius:8px}
+.cs2 .cs-slide b{display:block;font:800 14px var(--display);margin:8px 2px 2px}
+.cs2 .cs-agents{justify-items:start}
+@media (max-width:640px){.cs-row{grid-template-columns:1fr}.cs-row>div{max-width:260px}}
+.cs2 .cs-agents div{justify-content:flex-start}
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
@@ -1462,41 +1483,42 @@ dialog.cs::backdrop{background:rgba(14,32,24,.55);backdrop-filter:blur(4px)}
   </section>
 
 
-<dialog class="cs" id="csCarousel" aria-labelledby="csCarouselT">
+<dialog class="cs cs2" id="csCarousel" aria-labelledby="csCarouselT">
   <div class="cs-in">
-    <button type="button" class="cs-x" aria-label="Close case study">&times;</button>
-    <p class="cs-k">Case study · Carousel Studio</p>
-    <h2 id="csCarouselT">An Instagram carousel that reads like a copywriter wrote it.</h2>
-    <div class="cs-stats"><div><b>2 hrs → 5 min</b><span>per carousel</span></div><div><b>33 versions</b><span>in about 3 weeks</span></div><div><b>Built alone</b><span>for a tech media social team</span></div></div>
+    <button type="button" class="cs-x" aria-label="Close">&times;</button>
+    <h2 id="csCarouselT">How I built Carousel Studio</h2>
 
     <section><h3>The job</h3>
-      <div class="cs-strip"><span>Read the article</span><span>Find the point</span><span>Write 3 to 5 slides</span><span>Design</span><span>Approve</span></div>
-      <p class="cs-cap">The social team did this by hand for every story: about 2 hours a carousel. The goal was posts that feel curated without a copywriter on each one, and that people read to the last slide.</p>
+      <div class="cs-row">
+        <div class="cs-ig" aria-hidden="true"><div class="cs-ig-h"><i></i><b>technews</b></div><p>The device features a 6.7-inch LTPO AMOLED panel with 1–120Hz adaptive refresh, a 4nm octa-core chipset, 12GB LPDDR5X RAM, UFS 4.0 storage, a 50MP 1/1.3-inch main sensor with OIS, 5,000mAh battery with 80W wired charging, Wi-Fi 7, Bluetooth 5.4 and IP68…</p><small>Example of the old style</small></div>
+        <p>Before, an AI tool read each article and posted one long paragraph of specs straight to Instagram. Honestly, I would scroll right past it. So I gave myself one rule: every post has to leave the reader with something.</p>
+      </div>
     </section>
 
     <section><h3>What failed first</h3>
-      <div class="cs-two">
-        <div class="cs-card bad"><em>Version 1 · summarise the article</em><p>"The phone has a 6.7-inch display, a 5,000mAh battery and a 50MP camera, and starts at…"</p><small>Correct, but flat. The lines that made it sound human were the first to be cut.</small></div>
-        <div class="cs-card good"><em>Now · find the angle first</em><ol class="cs-angles"><li><span>Battery for heavy users</span><i style="--w:86%"></i></li><li><span>Price vs last year</span><i style="--w:64%"></i></li><li><span>Camera upgrade</span><i style="--w:48%"></i></li></ol><small>Claude drafts editorial angles, scores them, and the winner becomes the hook and the spine of every slide.</small></div>
+      <div class="cs-row">
+        <ol class="cs-angles"><li class="win"><span>Versus / Comparison</span><i style="--w:84%"></i></li><li><span>Value / Deal</span><i style="--w:66%"></i></li><li><span>Check this before you buy</span><i style="--w:52%"></i></li></ol>
+        <p>My first try just summarised the article. It was correct, but it cut the lines that made it sound human. Now Claude picks an angle before writing anything. Each angle gets a score, and the winner becomes the hook.</p>
       </div>
-      <p class="cs-cap ex">Example article and angles, for illustration.</p>
-    </section>
-
-    <section><h3>How a carousel gets made</h3>
-      <ol class="cs-flow"><li><b>Paste link</b>Article in</li><li><b>Score angles</b>Best one becomes the hook</li><li><b>Write slides</b>Short, plain, one idea each</li><li><b>Check</b>Numbers against the article, overflow flagged</li><li class="h"><b>Editor</b>Edits, approves and posts</li></ol>
-      <p class="cs-cap">Publishing stays manual on purpose. An editor signs off every post before it goes up.</p>
+      <small class="cs-ex">Example scores</small>
     </section>
 
     <section><h3>When the AI gets it wrong</h3>
-      <div class="cs-miss"><div class="cs-slide"><span class="cs-img">Photo shows another model</span><p>The new model in the headline</p></div><div class="cs-note"><b>Caught by the editor, not the tool.</b><p>The text was right, but the picture showed a different device. The tool cannot yet recognise phone models in photos, so matching images is the open problem, and the reason the editor check stays.</p></div></div>
+      <div class="cs-row">
+        <div class="cs-slide" aria-hidden="true">
+          <svg viewBox="0 0 160 110"><rect width="160" height="110" rx="10" fill="#EEF3F8"/><rect x="58" y="10" width="44" height="90" rx="9" fill="#2B3440"/><rect x="62" y="16" width="36" height="76" rx="5" fill="#7FB6E8"/><circle cx="80" cy="96" r="2" fill="#5E6B78"/><circle cx="117" cy="26" r="13" fill="none" stroke="#F0607E" stroke-width="3"/><path d="M108 17l18 18M126 17l-18 18" stroke="#F0607E" stroke-width="3" stroke-linecap="round"/></svg>
+          <b>New Sony camera</b>
+        </div>
+        <p>The headline said a new Sony camera. The picture was a phone. The tool can't recognise device models in photos yet, so an editor caught it. That's why a person still approves every post.</p>
+      </div>
     </section>
 
-    <section><h3>What I would do differently</h3>
-      <div class="cs-agents"><span class="sup">Supervisor agent</span><div><span>Angle</span><span>Writing</span><span>Fact-check</span><span>Images</span><span>Layout</span></div></div>
-      <p class="cs-cap">I started from a single PRD. With this many functions, I would now write an agents file: one agent per job, and a supervisor that checks each hand-off.</p>
+    <section><h3>What I'd do differently: add an agents.md file</h3>
+      <div class="cs-row">
+        <div class="cs-agents" aria-hidden="true"><span class="sup">Supervisor</span><div><span>Angle</span><span>Writing</span><span>Fact-check</span><span>Images</span></div></div>
+        <p>I started from one PRD. With this many moving parts, I'd give each job its own agent, and one supervisor to check the hand-offs.</p>
+      </div>
     </section>
-
-    <div class="cs-end"><a class="btn primary" href="#carousel-studio" data-csclose>Try the walkthrough</a></div>
   </div>
 </dialog>
 
