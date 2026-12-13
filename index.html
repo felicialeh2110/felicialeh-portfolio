@@ -1196,6 +1196,65 @@ nav.solid{background:color-mix(in srgb,var(--cream) 88%,transparent)!important;b
 #isles .isl[data-i="0"] b,#isles .isl[data-i="1"] b{margin-top:-58px!important;position:relative;z-index:2}
 #isles .isl[data-i="0"] b{margin-top:-50px!important}
 #isles .isl[data-i="0"].on b,#isles .isl[data-i="1"].on b{display:table!important;margin-left:auto!important;margin-right:auto!important}
+/* ===== v19: role-first hero, proof line, tools ===== */
+.sky header .hcue{margin:14px auto 0;font:600 clamp(19px,2.1vw,25px)/1.3 var(--display);letter-spacing:-.01em;color:#fff;text-shadow:0 2px 14px rgba(16,48,110,.3)}
+.sky header .proof{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:20px auto 0;padding:0;max-width:760px!important;width:auto}
+.sky header .proof span{font:700 14px var(--body);color:#0E2A4A;background:rgba(255,255,255,.9);padding:8px 14px;border-radius:99px;box-shadow:0 8px 18px -12px rgba(10,40,90,.5)}
+.contact .tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;margin:18px auto 6px}
+.contact .tools span{font:600 13px var(--body);padding:6px 12px;border-radius:99px;border:1px solid rgba(247,243,232,.35);color:#F7F3E8}
+.contact .tools .tl{border:0;padding-left:0;color:#9AD47A;font-weight:700}
+@media (max-width:600px){.sky header .proof{gap:6px}.sky header .proof span{font-size:12px;padding:6px 10px}}
+/* ===== v20: case study panel ===== */
+.cslink{font:700 14px var(--body);color:#14281C;text-decoration:underline;text-underline-offset:3px;align-self:center;padding:6px 4px}
+.cslink.small{font-size:13px}
+dialog.cs{border:0;padding:0;margin:auto;width:min(860px,94vw);max-height:90vh;border-radius:28px;background:#FBF7EC;color:#1D2A21;box-shadow:0 40px 80px -30px rgba(10,30,20,.6)}
+dialog.cs::backdrop{background:rgba(14,32,24,.55);backdrop-filter:blur(4px)}
+.cs-in{position:relative;padding:clamp(26px,5vw,52px);overflow:auto;max-height:90vh;box-sizing:border-box}
+.cs-x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius:50%;border:0;background:#14281C;color:#F7F3E8;font-size:24px;line-height:1;cursor:pointer}
+.cs-k{font:700 12px var(--body);letter-spacing:.14em;text-transform:uppercase;color:#3E7A2E;margin:0}
+.cs h2{font:800 clamp(26px,3.6vw,38px)/1.1 var(--display);letter-spacing:-.03em;margin:10px 0 22px;max-width:22ch;text-wrap:balance}
+.cs h3{font:800 19px var(--display);letter-spacing:-.01em;margin:0 0 12px}
+.cs section{padding-top:26px;margin-top:26px;border-top:1px solid rgba(20,40,28,.12)}
+.cs-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.cs-stats div{background:#FFD8C7;border-radius:18px;padding:14px 16px}
+.cs-stats b{display:block;font:800 20px var(--display)}
+.cs-stats span{font-size:13px;color:#46584B}
+.cs-strip{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.cs-strip span{background:#fff;border:1px solid rgba(20,40,28,.15);border-radius:99px;padding:7px 12px;font:600 13px var(--body)}
+.cs-strip span+span::before{content:"→ ";color:#9AA79C}
+.cs-cap{font-size:15px;line-height:1.55;color:#46584B;margin:12px 0 0;max-width:64ch}
+.cs-cap.ex{font-size:12px;color:#7D8B80;margin-top:8px}
+.cs-two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cs-card{background:#fff;border-radius:18px;padding:16px;border:2px solid transparent}
+.cs-card.bad{border-color:#F2B8A8}
+.cs-card.good{border-color:#A9D69A}
+.cs-card em{font:700 12px var(--body);font-style:normal;color:#46584B}
+.cs-card p{font-size:14px;line-height:1.5;margin:8px 0;color:#5E6C62}
+.cs-card small{display:block;font-size:13px;line-height:1.45;color:#1D2A21;margin-top:8px}
+.cs-angles{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px}
+.cs-angles li{display:grid;gap:4px;font:600 13px var(--body)}
+.cs-angles i{display:block;height:8px;border-radius:8px;background:#E7EFE3;position:relative;overflow:hidden}
+.cs-angles i::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--w);background:#5DB843;border-radius:8px}
+.cs-angles li:first-child span::after{content:"  · wins";color:#3E7A2E}
+.cs-flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:8px;counter-reset:f}
+.cs-flow li{background:#fff;border-radius:16px;padding:12px;font-size:13px;line-height:1.4;color:#46584B}
+.cs-flow li b{display:block;font:800 14px var(--display);color:#1D2A21;margin-bottom:4px}
+.cs-flow li.h{background:#14281C;color:#C9DCC4}
+.cs-flow li.h b{color:#F7F3E8}
+.cs-miss{display:grid;grid-template-columns:200px 1fr;gap:16px;align-items:center}
+.cs-slide{background:#fff;border-radius:16px;padding:10px;border:2px solid #F0607E}
+.cs-img{display:grid;place-items:center;aspect-ratio:4/3;border-radius:10px;background:repeating-linear-gradient(135deg,#EEE6DA 0 10px,#E6DDCF 10px 20px);font:700 12px var(--body);color:#B0405A;text-align:center;padding:6px}
+.cs-slide p{font:700 13px var(--body);margin:8px 2px 2px}
+.cs-note b{font:800 16px var(--display)}
+.cs-note p{font-size:14px;line-height:1.55;color:#46584B;margin:6px 0 0}
+.cs-agents{display:grid;justify-items:center;gap:10px}
+.cs-agents .sup{background:#14281C;color:#F7F3E8;border-radius:99px;padding:8px 16px;font:700 13px var(--body)}
+.cs-agents div{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
+.cs-agents div span{background:#E3F1DA;border-radius:99px;padding:7px 12px;font:600 13px var(--body)}
+.cs-end{margin-top:30px;text-align:center}
+@media (max-width:640px){.cs-stats,.cs-two{grid-template-columns:1fr}.cs-flow{grid-template-columns:1fr 1fr}.cs-miss{grid-template-columns:1fr}.cs-slide{max-width:220px}}
+.cs section{padding:26px 0 0!important;min-height:0!important;margin:26px 0 0!important;background:none!important}
+.cs .cs-in>h2+.cs-stats{margin-bottom:4px}
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
@@ -1210,7 +1269,8 @@ nav.solid{background:color-mix(in srgb,var(--cream) 88%,transparent)!important;b
       <a href="#islands">Islands</a>
       <a href="#catalogue">Catalogue</a>
       <a href="#notes">Notes</a>
-      <a href="#carousel-studio">Demos</a>
+      <a href="#carousel-studio">Walkthroughs</a>
+      <a href="https://docs.google.com/document/d/14vqPFgIGLhm4FHSWZdov0546SfMu5sFQBcthXIfW_aY/edit?usp=sharing" target="_blank" rel="noopener">CV</a>
       <a href="#contact">Contact</a>
       <button class="theme" id="theme" type="button" aria-label="Switch light and dark theme"><svg><use href="#sunmoon"/></svg></button>
     </div>
@@ -1230,7 +1290,9 @@ nav.solid{background:color-mix(in srgb,var(--cream) 88%,transparent)!important;b
   <header style="position: relative; max-width: 1280px; margin: 0 auto; padding: 56px 32px 10px; text-align: center; color: #fff">
     <p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; opacity: 0.92">AI product builder · Malaysia</p>
     <h1 style="margin: 14px auto 0; font-size: clamp(2.7rem, 6vw, 5rem); line-height: 0.98; font-weight: 800; letter-spacing: -0.045em; max-width: 13ch; text-shadow: 0 6px 30px rgba(10, 50, 120, 0.25)">AI products that feel human.</h1>
-    <p style="margin: 20px auto 0; font-size: 19px; line-height: 1.55; max-width: 44ch; opacity: 0.96">I'm Felicia, a Pilates instructor in Malaysia who builds AI tools. Four islands, four tools. Tap one to meet it.</p>
+    <p class="hcue">I find where people get stuck and change the cue.</p>
+    <p style="margin: 20px auto 0; font-size: 19px; line-height: 1.55; max-width: 44ch; opacity: 0.96">I build AI tools for content and operations teams. Teaching Pilates trained my eye for where people compensate; I bring the same eye to work. Four islands, four tools. Tap one to meet it.</p>
+    <p class="proof"><span>2 hrs → 5 min per carousel</span><span>Used daily by a newsroom</span><span>Open to AI building roles</span></p>
   </header>
 
   <svg class="hills" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true"><path fill="#7CC35A" d="M0 140V62C140 18 300 20 430 58s250 46 400 6 330-60 470-10c60 22 100 34 140 40v84Z"/><path fill="#5DB843" d="M0 140V96c170-40 330-34 470 0s300 24 460-6 360-26 510 14v36Z"/><circle cx="120" cy="58" r="20" fill="#4E9E3A"/><circle cx="146" cy="66" r="15" fill="#63B347"/><circle cx="1290" cy="40" r="22" fill="#4E9E3A"/><circle cx="1316" cy="50" r="16" fill="#63B347"/><circle cx="760" cy="72" r="14" fill="#4E9E3A"/></svg>
@@ -1291,13 +1353,13 @@ nav.solid{background:color-mix(in srgb,var(--cream) 88%,transparent)!important;b
         <p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.18em; color: #2E7D4F">ISLAND 01 · AI CONTENT TOOL</p>
         <h2 style="margin: 8px 0 0; font-size: 40px; font-weight: 800; letter-spacing: -0.035em">Carousel Studio</h2>
         <p style="margin: 12px auto 0; font-size: 17px; line-height: 1.65; max-width: 50ch; color: #22405F">Editors spent two hours hand-building every Instagram carousel. Now they paste an article link and approve clean, on-brand slides in five minutes, with every number checked.</p>
-        <div style="margin-top: 18px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap"><span style="font-size: 14px; font-weight: 700; background: #E8F3FD; padding: 9px 16px; border-radius: 99px">+500% likes and comments, 2 posts</span><a href="#carousel-studio" style="font-size: 14px; font-weight: 700; background: #0B2545; color: #fff; text-decoration: none; padding: 9px 18px; border-radius: 99px">Try the live demo</a></div>
+        <div style="margin-top: 18px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap"><span style="font-size: 14px; font-weight: 700; background: #E8F3FD; padding: 9px 16px; border-radius: 99px">2 hrs → 5 min per carousel</span><a href="#carousel-studio" style="font-size: 14px; font-weight: 700; background: #0B2545; color: #fff; text-decoration: none; padding: 9px 18px; border-radius: 99px">Try the walkthrough</a><a href="#how-carousel" class="cslink" data-cs="csCarousel" style="font-size: 14px; font-weight: 700; color: #0B2545; text-decoration: none; padding: 9px 16px; border-radius: 99px; box-shadow: inset 0 0 0 1.5px #0B2545">Read how I built it</a></div>
     </div>
     <div class="icard" data-i="1" hidden>
         <p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.18em; color: #2E7D4F">ISLAND 02 · AI NEWSROOM ASSISTANT</p>
         <h2 style="margin: 8px 0 0; font-size: 40px; font-weight: 800; letter-spacing: -0.035em">Second Brain</h2>
         <p style="margin: 12px auto 0; font-size: 17px; line-height: 1.65; max-width: 50ch; color: #22405F">Launch news lands first in company inboxes, and writers were chasing it across tabs. Second Brain reads those emails, drafts the article with sources, and hands it to Carousel Studio.</p>
-        <div style="margin-top: 18px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap"><span style="font-size: 14px; font-weight: 700; background: #E8F3FD; padding: 9px 16px; border-radius: 99px">News refreshed twice a day</span><a href="#second-brain" style="font-size: 14px; font-weight: 700; background: #0B2545; color: #fff; text-decoration: none; padding: 9px 18px; border-radius: 99px">Try the live demo</a></div>
+        <div style="margin-top: 18px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap"><span style="font-size: 14px; font-weight: 700; background: #E8F3FD; padding: 9px 16px; border-radius: 99px">News refreshed twice a day</span><a href="#second-brain" style="font-size: 14px; font-weight: 700; background: #0B2545; color: #fff; text-decoration: none; padding: 9px 18px; border-radius: 99px">Try the walkthrough</a></div>
     </div>
     <div class="icard" data-i="2" hidden>
         <p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.18em; color: #2E7D4F">ISLAND 03 · AI CHAT ASSISTANT</p>
@@ -1322,7 +1384,7 @@ nav.solid{background:color-mix(in srgb,var(--cream) 88%,transparent)!important;b
     <div class="wrap cat-head">
       <div class="rv">
         <h2 class="h2">Project catalogue</h2>
-        <p class="lead">Five AI tools, each built around one slow, repetitive job. Slide through them, or zoom into an island.</p>
+        <p class="lead">Four AI tools, each built around one slow, repetitive job. Slide through them, or zoom into an island.</p>
       </div>
       <div class="cat-tabs rv" role="group" aria-label="Filter projects">
         <button type="button" aria-pressed="true" data-f="all">All</button>
@@ -1339,7 +1401,7 @@ nav.solid{background:color-mix(in srgb,var(--cream) 88%,transparent)!important;b
           <h3>Carousel Studio</h3>
           <p>Article link in, an on-brand Instagram carousel out, ready for an editor to approve.</p>
           <b class="pstat">2 hrs to 5 min per carousel</b>
-          <div class="pact"><button type="button" class="btn small primary" data-zoom="0">Zoom in</button><a class="btn small ghost" href="#carousel-studio">Live demo</a></div>
+          <div class="pact"><button type="button" class="btn small primary" data-zoom="0">Zoom in</button><a class="btn small ghost" href="#carousel-studio">Walkthrough</a><a class="cslink small" href="#how-carousel" data-cs="csCarousel">Read how I built it</a></div>
         </div>
       </article>
       <article class="pcard" data-tags="newsroom" style="--c:#F8D2E2">
@@ -1349,7 +1411,7 @@ nav.solid{background:color-mix(in srgb,var(--cream) 88%,transparent)!important;b
           <h3>Second Brain</h3>
           <p>Reads tech companies' launch emails and drafts the article, with a source on every fact.</p>
           <b class="pstat">News refreshed twice a day</b>
-          <div class="pact"><button type="button" class="btn small primary" data-zoom="1">Zoom in</button><a class="btn small ghost" href="#second-brain">Live demo</a></div>
+          <div class="pact"><button type="button" class="btn small primary" data-zoom="1">Zoom in</button><a class="btn small ghost" href="#second-brain">Walkthrough</a></div>
         </div>
       </article>
       <article class="pcard" data-tags="chat newsroom" style="--c:#C9E4FA">
@@ -1359,7 +1421,7 @@ nav.solid{background:color-mix(in srgb,var(--cream) 88%,transparent)!important;b
           <h3>Telegram Bot</h3>
           <p>Staff ask the Second Brain in plain words inside Telegram and get an answer with sources.</p>
           <b class="pstat">0 commands to learn</b>
-          <div class="pact"><button type="button" class="btn small primary" data-zoom="2">Zoom in</button><a class="btn small ghost" href="#telegram-bot">Live demo</a></div>
+          <div class="pact"><button type="button" class="btn small primary" data-zoom="2">Zoom in</button><a class="btn small ghost" href="#telegram-bot">Walkthrough</a></div>
         </div>
       </article>
       <article class="pcard" data-tags="automation newsroom" style="--c:#D6EDC2">
@@ -1369,17 +1431,7 @@ nav.solid{background:color-mix(in srgb,var(--cream) 88%,transparent)!important;b
           <h3>Social Workflow</h3>
           <p>News is crawled, the team is pinged and the post is drafted. A person reviews and posts.</p>
           <b class="pstat">4 manual steps down to 1</b>
-          <div class="pact"><button type="button" class="btn small primary" data-zoom="3">Zoom in</button><a class="btn small ghost" href="#workflow">Live demo</a></div>
-        </div>
-      </article>
-      <article class="pcard" data-tags="chat" style="--c:#FBE5AE">
-        <div class="cthumb"><svg viewBox="0 0 240 240" aria-hidden="true"><ellipse cx="120" cy="196" rx="78" ry="12" fill="#E8C27A"/><rect x="38" y="52" width="128" height="52" rx="26" fill="#FFFFFF"/><rect x="58" y="70" width="70" height="10" rx="5" fill="#C9B07A"/><path d="M58 104l-8 16 24-16Z" fill="#FFFFFF"/><rect x="78" y="118" width="128" height="52" rx="26" fill="#4C9A5B"/><rect x="98" y="136" width="84" height="10" rx="5" fill="#CFEBD2"/><path d="M186 170l10 16-26-16Z" fill="#4C9A5B"/></svg></div>
-        <div class="pbody">
-          <span class="ptag">Studio chatbot</span>
-          <h3>Pilates studio chatbot</h3>
-          <p>A chatbot for a Pilates studio chain with 50+ locations across Malaysia, Singapore and Indonesia, in the brand's own tone.</p>
-          <b class="pstat">Voiceflow, WhatsApp, Messenger</b>
-          <div class="pact"><a class="btn small primary" href="#contact">Ask me about it</a></div>
+          <div class="pact"><button type="button" class="btn small primary" data-zoom="3">Zoom in</button><a class="btn small ghost" href="#workflow">Walkthrough</a></div>
         </div>
       </article>
     </div>
@@ -1404,16 +1456,54 @@ nav.solid{background:color-mix(in srgb,var(--cream) 88%,transparent)!important;b
 
   <section class="dband">
     <div class="wrap rv">
-      <h2 class="h2">Try the live demos</h2>
+      <h2 class="h2">Try the interactive walkthroughs</h2>
       <p class="lead">Each island has a working demo below. Press the highlighted buttons and watch what the tool does.</p>
     </div>
   </section>
 
 
+<dialog class="cs" id="csCarousel" aria-labelledby="csCarouselT">
+  <div class="cs-in">
+    <button type="button" class="cs-x" aria-label="Close case study">&times;</button>
+    <p class="cs-k">Case study · Carousel Studio</p>
+    <h2 id="csCarouselT">An Instagram carousel that reads like a copywriter wrote it.</h2>
+    <div class="cs-stats"><div><b>2 hrs → 5 min</b><span>per carousel</span></div><div><b>33 versions</b><span>in about 3 weeks</span></div><div><b>Built alone</b><span>for a tech media social team</span></div></div>
+
+    <section><h3>The job</h3>
+      <div class="cs-strip"><span>Read the article</span><span>Find the point</span><span>Write 3 to 5 slides</span><span>Design</span><span>Approve</span></div>
+      <p class="cs-cap">The social team did this by hand for every story: about 2 hours a carousel. The goal was posts that feel curated without a copywriter on each one, and that people read to the last slide.</p>
+    </section>
+
+    <section><h3>What failed first</h3>
+      <div class="cs-two">
+        <div class="cs-card bad"><em>Version 1 · summarise the article</em><p>"The phone has a 6.7-inch display, a 5,000mAh battery and a 50MP camera, and starts at…"</p><small>Correct, but flat. The lines that made it sound human were the first to be cut.</small></div>
+        <div class="cs-card good"><em>Now · find the angle first</em><ol class="cs-angles"><li><span>Battery for heavy users</span><i style="--w:86%"></i></li><li><span>Price vs last year</span><i style="--w:64%"></i></li><li><span>Camera upgrade</span><i style="--w:48%"></i></li></ol><small>Claude drafts editorial angles, scores them, and the winner becomes the hook and the spine of every slide.</small></div>
+      </div>
+      <p class="cs-cap ex">Example article and angles, for illustration.</p>
+    </section>
+
+    <section><h3>How a carousel gets made</h3>
+      <ol class="cs-flow"><li><b>Paste link</b>Article in</li><li><b>Score angles</b>Best one becomes the hook</li><li><b>Write slides</b>Short, plain, one idea each</li><li><b>Check</b>Numbers against the article, overflow flagged</li><li class="h"><b>Editor</b>Edits, approves and posts</li></ol>
+      <p class="cs-cap">Publishing stays manual on purpose. An editor signs off every post before it goes up.</p>
+    </section>
+
+    <section><h3>When the AI gets it wrong</h3>
+      <div class="cs-miss"><div class="cs-slide"><span class="cs-img">Photo shows another model</span><p>The new model in the headline</p></div><div class="cs-note"><b>Caught by the editor, not the tool.</b><p>The text was right, but the picture showed a different device. The tool cannot yet recognise phone models in photos, so matching images is the open problem, and the reason the editor check stays.</p></div></div>
+    </section>
+
+    <section><h3>What I would do differently</h3>
+      <div class="cs-agents"><span class="sup">Supervisor agent</span><div><span>Angle</span><span>Writing</span><span>Fact-check</span><span>Images</span><span>Layout</span></div></div>
+      <p class="cs-cap">I started from a single PRD. With this many functions, I would now write an agents file: one agent per job, and a supervisor that checks each hand-off.</p>
+    </section>
+
+    <div class="cs-end"><a class="btn primary" href="#carousel-studio" data-csclose>Try the walkthrough</a></div>
+  </div>
+</dialog>
+
   <section id="carousel-studio">
     <div class="wrap">
       <div class="cs-head rv">
-        <span class="eyebrow">Live demo</span>
+        <span class="eyebrow">Interactive walkthrough</span>
         <h2 class="h2">Carousel Studio</h2>
         <p class="lead">Paste an article link, get an Instagram carousel and a promo video. Built for a Malaysian tech and deals media team. <strong>Compare a raw AI draft with the finished slide, then edit one yourself.</strong></p>
       </div>
@@ -1497,7 +1587,7 @@ nav.solid{background:color-mix(in srgb,var(--cream) 88%,transparent)!important;b
   <section id="second-brain">
     <div class="wrap">
       <div class="cs-head rv">
-        <span class="eyebrow">Live demo</span>
+        <span class="eyebrow">Interactive walkthrough</span>
         <h2 class="h2">Second Brain</h2>
         <p class="lead">First-hand tech news in, a drafted article out. Every spec is explained in plain words, and one click sends the draft to Carousel Studio.</p>
       </div>
@@ -1520,7 +1610,7 @@ nav.solid{background:color-mix(in srgb,var(--cream) 88%,transparent)!important;b
   <section id="telegram-bot">
     <div class="wrap">
       <div class="cs-head rv">
-        <span class="eyebrow">Live demo</span>
+        <span class="eyebrow">Interactive walkthrough</span>
         <h2 class="h2">Second Brain Telegram bot</h2>
         <p class="lead">Staff ask the Second Brain anything inside Telegram, in plain words or with a tap. No commands to learn, and no need to open Claude.</p>
       </div>
@@ -1546,7 +1636,7 @@ nav.solid{background:color-mix(in srgb,var(--cream) 88%,transparent)!important;b
   <section id="workflow">
     <div class="wrap">
       <div class="cs-head rv">
-        <span class="eyebrow">Live demo</span>
+        <span class="eyebrow">Interactive walkthrough</span>
         <h2 class="h2">Automated social workflow</h2>
         <p class="lead">News is crawled twice a day, the team is pinged on Telegram, and the article and Instagram post are drafted for you. A person only reviews and posts.</p>
       </div>
@@ -1571,7 +1661,8 @@ nav.solid{background:color-mix(in srgb,var(--cream) 88%,transparent)!important;b
     <svg class="treeline" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120V70c40-6 60-40 90-40s40 30 70 30 40-46 80-46 50 40 80 40 46-28 80-28 40 34 76 34 44-50 86-50 50 44 86 44 40-24 76-24 46 36 86 36 44-40 84-40 46 30 80 30 40-52 84-52 48 46 84 46 40-26 76-26 44 34 84 34 40-40 76-40 40 28 70 28V120Z"/></svg>
     <div class="wrap">
       <h2 class="h2 rv">Let's build something that feels human.</h2>
-      <p class="lead rv" style="--d:.08s">Open to roles and freelance projects. Tell me where your users get stuck and I'll tell you what I'd try first.</p>
+      <p class="lead rv" style="--d:.08s">Open to AI building roles, full-time or freelance, wherever there is a real problem to solve. Tell me where your users get stuck and I'll tell you what I'd try first.</p>
+      <div class="tools rv" style="--d:.12s"><span class="tl">Tools I build with</span><span>Claude</span><span>GitHub</span><span>Cloudflare</span><span>Telegram Bot API</span><span>Manus</span><span>Monid</span></div>
       <div class="cta-row rv" style="--d:.16s" id="contactRow"></div>
       <p class="addr" id="addr"></p>
       <div class="copied" id="copied" aria-live="polite"></div>
@@ -1854,6 +1945,7 @@ nav.solid{background:color-mix(in srgb,var(--cream) 88%,transparent)!important;b
   var made=false;
   if(CONTACT.email){ made=true; var b=document.createElement('button'); b.type='button'; b.className='btn primary magnetic'; b.textContent='Copy email'; b.addEventListener('click',function(){copyText(CONTACT.email,'Email')}); row.appendChild(b); $('#addr').textContent=CONTACT.email; }
   if(CONTACT.linkedin){ made=true; var l=document.createElement('a'); l.className='btn ghost magnetic'; l.href=CONTACT.linkedin; l.target='_blank'; l.rel='noopener'; l.textContent='LinkedIn'; row.appendChild(l); }
+  (function(){ var c=document.createElement('a'); c.className='btn ghost magnetic'; c.href='https://docs.google.com/document/d/14vqPFgIGLhm4FHSWZdov0546SfMu5sFQBcthXIfW_aY/edit?usp=sharing'; c.target='_blank'; c.rel='noopener'; c.textContent='View my CV'; row.appendChild(c); made=true; })();
   if(CONTACT.instagram){ made=true; var a=document.createElement('a'); a.className='btn ghost magnetic'; a.href=CONTACT.instagram; a.target='_blank'; a.rel='noopener'; a.textContent='Instagram'; row.appendChild(a); }
   if(!made){ row.innerHTML='<span class="badge">Contact details coming soon</span>'; }
 
@@ -2022,7 +2114,7 @@ nav.solid{background:color-mix(in srgb,var(--cream) 88%,transparent)!important;b
   var linkBox=$('.links');
   if(linkBox&&A&&!reduce){
     var pill=document.createElement('span'); pill.className='pill'; linkBox.insertBefore(pill,linkBox.firstChild);
-    var anchors=$$('.links a'), curA=null;
+    var anchors=$$('.links a[href^="#"]'), curA=null;
     var movePill=function(a,instant){
       if(!a||!a.offsetWidth){ A.remove(pill); A({targets:pill,opacity:0,duration:250,easing:'easeOutQuad'}); return; }
       A.remove(pill);
@@ -2118,7 +2210,7 @@ nav.solid{background:color-mix(in srgb,var(--cream) 88%,transparent)!important;b
         cap('AI drafts were faster, but nobody posted them without re-checking every line.'),true),
       pg(S2,'Paste a link. Approve the slides.',
         shift(input('Article link','example.com/airpure-mini'),thumbs(4,-1))+
-        bars([['Time per carousel',120,'2 hrs',5,'5 min'],['Likes and comments',1,'Baseline',6,'+500%','2 recent posts, before vs after']])),
+        bars([['Time per carousel',120,'2 hrs',5,'5 min']])),
       pg(S3,'The editor steers. The AI drafts.',
         ph(1,'Trigger and context',input('Paste a link','example.com/airpure-mini'),'It reads the article itself. Only the link is asked for.')+
         ph(2,'Generation and transparency',pills(['Deal value','Allergy relief','Quiet sleep'],0),'Top 3 angles offered. The editor picks one.')+
@@ -2132,7 +2224,7 @@ nav.solid{background:color-mix(in srgb,var(--cream) 88%,transparent)!important;b
         fm('Cost','Promo videos',chip('0 AI video credits','ok')),true),
       pg(S6,'What I chose not to build.',
         oos([['Auto-posting to Instagram','An editor approves every slide.'],['Writing straight from the article','One article can be read many ways, so an angle comes first.']],
-          'The +500% comes from 2 posts, a small sample.','Receive articles from Second Brain automatically.','#carousel-studio','Try the editor'))
+          'Engagement needs a bigger sample before I claim a number.','Receive articles from Second Brain automatically.','#carousel-studio','Try the editor'))
      ]},
     {name:'Second Brain',tag:'First-hand news, drafted',c1:'#A5731F',c2:'#5B3C0D',link:'#second-brain',
      pages:[
@@ -2215,7 +2307,7 @@ nav.solid{background:color-mix(in srgb,var(--cream) 88%,transparent)!important;b
   function pvL(i,p){ return '<span class="pl">Project 0'+(i+1)+' · '+p.kind+'</span><h3 class="pv-t">'+p.name+'</h3><p class="pv-d">'+p.pitch+'</p><div class="pv-m">'+p.metrics.map(function(m){ return '<div class="fx"><b>'+m[0]+'</b><span>'+m[1]+'</span></div>'; }).join('')+'</div><div class="pv-tags">'+p.stack.map(function(s){ return '<span>'+s+'</span>'; }).join('')+'</div><span class="hw pv-hint">flip for the full story'+CURL+'</span>'; }
   function pvR(rows){ return '<span class="pl">At a glance</span><span class="k-ex">Example content</span><div class="pv">'+rows.map(function(r,k){ return '<div class="pv-row fx'+(k%2?' alt':'')+'"><div class="pv-mock">'+r[0]+'</div><span class="hw">'+CURL+r[1]+'</span></div>'; }).join('')+'</div>'; }
   var PV=[
-    {kind:'AI content tool',pitch:'Paste an article link. Get an on-brand Instagram carousel and a promo video, ready for an editor to approve.',metrics:[['2 hrs '+ARW+' 5 min','per carousel'],['+500%','likes and comments, 2 recent posts']],stack:['Claude','Layered prompts','Editor review'],
+    {kind:'AI content tool',pitch:'Paste an article link. Get an on-brand Instagram carousel and a promo video, ready for an editor to approve.',metrics:[['2 hrs '+ARW+' 5 min','per carousel']],stack:['Claude','Layered prompts','Editor review'],
      rows:[[slideMini('Introducing the revolutionary AirPure Mini — a game-changer',['Long dash','Cut off']),'the raw AI draft, flagged'],[thumbs(4,-1,true),'after my rules: clean, on-brand slides'],[checks([['RM499','Found in the article',true]]),'every number checked']]},
     {kind:'AI newsroom assistant',pitch:'Turns tech companies’ launch and promo emails into drafted articles with sources, then hands them to Carousel Studio.',metrics:[['2× a day','news refresh'],['1 click','to Carousel Studio']],stack:['Claude','Email intake','Sources on every fact'],
      rows:[[mail([['Nova Mobile','Launch: Nova X2 arrives 12 Dec','Launch',true],['Weekly roundup','Your newsletter digest','Skip',false]]),'launch emails in, noise out'],['<div class="k-ui k-doc sm"><b>Nova X2 lands in Malaysia</b><i></i><i class="s"></i>'+chip('2 sources','ok')+'</div>','a draft with sources'],['<div class="k-ui k-note"><b>8GB RAM</b><span>In plain words: more apps stay open.</span></div>','specs in plain words']]},
@@ -2800,6 +2892,21 @@ nav.solid{background:color-mix(in srgb,var(--cream) 88%,transparent)!important;b
   (function(){ var n=$('nav'), s=$('.sky'); if(!n||!s||!window.IntersectionObserver) return;
     new IntersectionObserver(function(es){ n.classList.toggle('solid',!es[0].isIntersecting); },{rootMargin:'-70px 0px 0px 0px'}).observe(s); })();
 
+
+  /* ---------- case studies: "Read how I built it" opens an in-page panel (shareable via #how-...) ---------- */
+  (function(){
+    var map={'#how-carousel':'csCarousel'};
+    function open(id){ var d=document.getElementById(id); if(!d||d.open) return; try{ d.showModal(); }catch(e){ d.setAttribute('open',''); } document.body.style.overflow='hidden'; var c=d.querySelector('.cs-in'); if(c) c.scrollTop=0; }
+    function shut(d){ if(d.open){ d.close(); } }
+    $$('dialog.cs').forEach(function(d){
+      d.addEventListener('close',function(){ document.body.style.overflow=''; if(map[location.hash]===d.id){ try{ history.replaceState(null,'',location.pathname+location.search); }catch(e){} } });
+      d.addEventListener('click',function(e){ if(e.target===d) shut(d); });
+      $$('.cs-x,[data-csclose]',d).forEach(function(b){ b.addEventListener('click',function(){ shut(d); }); });
+    });
+    $$('[data-cs]').forEach(function(a){ a.addEventListener('click',function(e){ e.preventDefault(); open(a.getAttribute('data-cs')); try{ history.replaceState(null,'',a.getAttribute('href')); }catch(x){} }); });
+    function fromHash(){ if(map[location.hash]) open(map[location.hash]); }
+    addEventListener('hashchange',fromHash); fromHash();
+  })();
   /* ---------- notes: a koi pond, drawn live (water light, ripples, glints, lily pads) ---------- */
   (function(){
     var host=$('.notes .grass'); if(!host) return;
