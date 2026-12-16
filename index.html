@@ -1276,6 +1276,10 @@ dialog.cs2{width:min(720px,94vw)}
 .cs2 .cs-agents{justify-items:start}
 @media (max-width:640px){.cs-row{grid-template-columns:1fr}.cs-row>div{max-width:260px}}
 .cs2 .cs-agents div{justify-content:flex-start}
+/* v22: catalogue alignment */
+.cat-rail{scroll-padding-inline:max(16px,calc((100vw - 1120px)/2 + 16px));padding-inline:max(16px,calc((100vw - 1120px)/2 + 16px))}
+.cat-rail:focus-visible{outline:none}
+.pbody .cslink{align-self:flex-start;padding:2px 0}
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
@@ -1313,7 +1317,6 @@ dialog.cs2{width:min(720px,94vw)}
     <h1 style="margin: 14px auto 0; font-size: clamp(2.7rem, 6vw, 5rem); line-height: 0.98; font-weight: 800; letter-spacing: -0.045em; max-width: 13ch; text-shadow: 0 6px 30px rgba(10, 50, 120, 0.25)">AI products that feel human.</h1>
     <p class="hcue">I find where people get stuck and change the cue.</p>
     <p style="margin: 20px auto 0; font-size: 19px; line-height: 1.55; max-width: 44ch; opacity: 0.96">I build AI tools for content and operations teams. Teaching Pilates trained my eye for where people compensate; I bring the same eye to work. Four islands, four tools. Tap one to meet it.</p>
-    <p class="proof"><span>2 hrs → 5 min per carousel</span><span>Used daily by a newsroom</span><span>Open to AI building roles</span></p>
   </header>
 
   <svg class="hills" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true"><path fill="#7CC35A" d="M0 140V62C140 18 300 20 430 58s250 46 400 6 330-60 470-10c60 22 100 34 140 40v84Z"/><path fill="#5DB843" d="M0 140V96c170-40 330-34 470 0s300 24 460-6 360-26 510 14v36Z"/><circle cx="120" cy="58" r="20" fill="#4E9E3A"/><circle cx="146" cy="66" r="15" fill="#63B347"/><circle cx="1290" cy="40" r="22" fill="#4E9E3A"/><circle cx="1316" cy="50" r="16" fill="#63B347"/><circle cx="760" cy="72" r="14" fill="#4E9E3A"/></svg>
@@ -1374,25 +1377,25 @@ dialog.cs2{width:min(720px,94vw)}
         <p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.18em; color: #2E7D4F">ISLAND 01 · AI CONTENT TOOL</p>
         <h2 style="margin: 8px 0 0; font-size: 40px; font-weight: 800; letter-spacing: -0.035em">Carousel Studio</h2>
         <p style="margin: 12px auto 0; font-size: 17px; line-height: 1.65; max-width: 50ch; color: #22405F">Editors spent two hours hand-building every Instagram carousel. Now they paste an article link and approve clean, on-brand slides in five minutes, with every number checked.</p>
-        <div style="margin-top: 18px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap"><span style="font-size: 14px; font-weight: 700; background: #E8F3FD; padding: 9px 16px; border-radius: 99px">2 hrs → 5 min per carousel</span><a href="#carousel-studio" style="font-size: 14px; font-weight: 700; background: #0B2545; color: #fff; text-decoration: none; padding: 9px 18px; border-radius: 99px">Try the walkthrough</a><a href="#how-carousel" class="cslink" data-cs="csCarousel" style="font-size: 14px; font-weight: 700; color: #0B2545; text-decoration: none; padding: 9px 16px; border-radius: 99px; box-shadow: inset 0 0 0 1.5px #0B2545">Read how I built it</a></div>
+        <div style="margin-top: 18px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap"><a href="#carousel-studio" style="font-size: 14px; font-weight: 700; background: #0B2545; color: #fff; text-decoration: none; padding: 9px 18px; border-radius: 99px">Try the walkthrough</a><a href="#how-carousel" class="cslink" data-cs="csCarousel" style="font-size: 14px; font-weight: 700; color: #0B2545; text-decoration: none; padding: 9px 16px; border-radius: 99px; box-shadow: inset 0 0 0 1.5px #0B2545">Read how I built it</a></div>
     </div>
     <div class="icard" data-i="1" hidden>
         <p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.18em; color: #2E7D4F">ISLAND 02 · AI NEWSROOM ASSISTANT</p>
         <h2 style="margin: 8px 0 0; font-size: 40px; font-weight: 800; letter-spacing: -0.035em">Second Brain</h2>
         <p style="margin: 12px auto 0; font-size: 17px; line-height: 1.65; max-width: 50ch; color: #22405F">Launch news lands first in company inboxes, and writers were chasing it across tabs. Second Brain reads those emails, drafts the article with sources, and hands it to Carousel Studio.</p>
-        <div style="margin-top: 18px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap"><span style="font-size: 14px; font-weight: 700; background: #E8F3FD; padding: 9px 16px; border-radius: 99px">News refreshed twice a day</span><a href="#second-brain" style="font-size: 14px; font-weight: 700; background: #0B2545; color: #fff; text-decoration: none; padding: 9px 18px; border-radius: 99px">Try the walkthrough</a></div>
+        <div style="margin-top: 18px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap"><a href="#second-brain" style="font-size: 14px; font-weight: 700; background: #0B2545; color: #fff; text-decoration: none; padding: 9px 18px; border-radius: 99px">Try the walkthrough</a></div>
     </div>
     <div class="icard" data-i="2" hidden>
         <p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.18em; color: #2E7D4F">ISLAND 03 · AI CHAT ASSISTANT</p>
         <h2 style="margin: 8px 0 0; font-size: 40px; font-weight: 800; letter-spacing: -0.035em">Telegram Bot</h2>
         <p style="margin: 12px auto 0; font-size: 17px; line-height: 1.65; max-width: 50ch; color: #22405F">On deadline, a quick fact meant opening a dashboard or asking around. Now staff ask the Second Brain in Telegram, in plain words, and get an answer with sources in seconds.</p>
-        <div style="margin-top: 18px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap"><span style="font-size: 14px; font-weight: 700; background: #E8F3FD; padding: 9px 16px; border-radius: 99px">0 commands to learn</span><a href="#telegram-bot" style="font-size: 14px; font-weight: 700; background: #0B2545; color: #fff; text-decoration: none; padding: 9px 18px; border-radius: 99px">Chat with the bot</a></div>
+        <div style="margin-top: 18px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap"><a href="#telegram-bot" style="font-size: 14px; font-weight: 700; background: #0B2545; color: #fff; text-decoration: none; padding: 9px 18px; border-radius: 99px">Chat with the bot</a></div>
     </div>
     <div class="icard" data-i="3" hidden>
         <p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.18em; color: #2E7D4F">ISLAND 04 · AI AUTOMATION</p>
         <h2 style="margin: 8px 0 0; font-size: 40px; font-weight: 800; letter-spacing: -0.035em">Social Workflow</h2>
         <p style="margin: 12px auto 0; font-size: 17px; line-height: 1.65; max-width: 50ch; color: #22405F">Spotting news, pinging the team, writing and designing took four hand-offs per story. Now it runs on its own twice a day, and a person only reviews and posts.</p>
-        <div style="margin-top: 18px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap"><span style="font-size: 14px; font-weight: 700; background: #E8F3FD; padding: 9px 16px; border-radius: 99px">4 manual steps down to 1</span><a href="#workflow" style="font-size: 14px; font-weight: 700; background: #0B2545; color: #fff; text-decoration: none; padding: 9px 18px; border-radius: 99px">Play a day</a></div>
+        <div style="margin-top: 18px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap"><a href="#workflow" style="font-size: 14px; font-weight: 700; background: #0B2545; color: #fff; text-decoration: none; padding: 9px 18px; border-radius: 99px">Play a day</a></div>
     </div>
   </div>
 </section>
@@ -1421,8 +1424,8 @@ dialog.cs2{width:min(720px,94vw)}
           <span class="ptag">Content tool</span>
           <h3>Carousel Studio</h3>
           <p>Article link in, an on-brand Instagram carousel out, ready for an editor to approve.</p>
-          <b class="pstat">2 hrs to 5 min per carousel</b>
-          <div class="pact"><button type="button" class="btn small primary" data-zoom="0">Zoom in</button><a class="btn small ghost" href="#carousel-studio">Walkthrough</a><a class="cslink small" href="#how-carousel" data-cs="csCarousel">Read how I built it</a></div>
+          <a class="cslink small" href="#how-carousel" data-cs="csCarousel">Read how I built it</a>
+          <div class="pact"><button type="button" class="btn small primary" data-zoom="0">Zoom in</button><a class="btn small ghost" href="#carousel-studio">Walkthrough</a></div>
         </div>
       </article>
       <article class="pcard" data-tags="newsroom" style="--c:#F8D2E2">
@@ -1431,7 +1434,6 @@ dialog.cs2{width:min(720px,94vw)}
           <span class="ptag">Newsroom assistant</span>
           <h3>Second Brain</h3>
           <p>Reads tech companies' launch emails and drafts the article, with a source on every fact.</p>
-          <b class="pstat">News refreshed twice a day</b>
           <div class="pact"><button type="button" class="btn small primary" data-zoom="1">Zoom in</button><a class="btn small ghost" href="#second-brain">Walkthrough</a></div>
         </div>
       </article>
@@ -1441,7 +1443,6 @@ dialog.cs2{width:min(720px,94vw)}
           <span class="ptag">Chat assistant</span>
           <h3>Telegram Bot</h3>
           <p>Staff ask the Second Brain in plain words inside Telegram and get an answer with sources.</p>
-          <b class="pstat">0 commands to learn</b>
           <div class="pact"><button type="button" class="btn small primary" data-zoom="2">Zoom in</button><a class="btn small ghost" href="#telegram-bot">Walkthrough</a></div>
         </div>
       </article>
@@ -1451,7 +1452,6 @@ dialog.cs2{width:min(720px,94vw)}
           <span class="ptag">Automation</span>
           <h3>Social Workflow</h3>
           <p>News is crawled, the team is pinged and the post is drafted. A person reviews and posts.</p>
-          <b class="pstat">4 manual steps down to 1</b>
           <div class="pact"><button type="button" class="btn small primary" data-zoom="3">Zoom in</button><a class="btn small ghost" href="#workflow">Walkthrough</a></div>
         </div>
       </article>
